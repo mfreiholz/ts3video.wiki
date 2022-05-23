@@ -282,7 +282,7 @@ On some systems it's possible to run the `videoserver` binary directly (e.g. Ubu
 
 ## Server status web-app                                                <a name="server-status" class="anchor"></a>
 
-Please head to the [server status web-app documentation](./server-status) page.
+Please head to the [server status web-app documentation](https://github.com/mfreiholz/ts3video/wiki/Documentation-V1-Server-Status) page.
 
 ## Logging                                                              <a name="server-logging" class="anchor"></a>
 

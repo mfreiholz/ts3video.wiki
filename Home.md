@@ -1,5 +1,5 @@
-- __[Latest](#)__ (0.6 / 0.7 / 0.8 / 0.10 / 0.11 / 0.12 / 0.13 / 0.14)
-- [Version 0.5](#)
+- __[Latest](https://github.com/mfreiholz/ts3video/wiki/Documentation-V2)__ (0.6 / 0.7 / 0.8 / 0.10 / 0.11 / 0.12 / 0.13 / 0.14)
+- [Version 0.5](https://github.com/mfreiholz/ts3video/wiki/Documentation-V1)
 
 ## Note for Updaters (Linux)
 
